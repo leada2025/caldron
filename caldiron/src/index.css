@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-primary-dark text-text-light font-sans;
+  }
+}
+
+@layer components {
+  .glass-effect {
+    @apply bg-primary-dark/80 backdrop-blur-md border border-white/10;
+  }
+  
+  .premium-card {
+    @apply bg-primary-card rounded-xl shadow-3d border border-white/5 hover:shadow-premium-hover transition-all duration-300;
+  }
+  
+  .red-glow {
+    box-shadow: 0 0 20px rgba(193, 18, 31, 0.3);
+  }
+  
+  .text-3d {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5), 0 4px 8px rgba(0, 0, 0, 0.3);
+  }
+}
