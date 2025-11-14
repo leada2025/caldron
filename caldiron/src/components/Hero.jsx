@@ -60,7 +60,7 @@ const Hero = () => {
             >
              A Therapeutic Strategy to Correct Distributed Calcium Metabolism <br />
                The formulation supports joint and bone wellness, helps maintain normal 
-              bone density, and enhances calcium absorption
+              bone density, and enhances calcium absorption.
             </motion.p>
           </motion.div>
 
